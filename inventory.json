@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1776351747,
+        "judul": "Rumah Alice yang Hangat",
+        "foto": "https://cdn.pixabay.com/photo/2021/01/13/13/46/house-5914171_1280.jpg",
+        "kategori": "Edukasi",
+        "deskripsi": "Rumah Alice ditumbuhi dengan kehangatan keluarga setiap hari nya entah mama atau papa nya yang setiap hari ada peran nya dan membuat suasana menjadi adem, tentram, dan sejahtera."
+    },
+    {
+        "id": 1776356662,
+        "judul": "Machine si Mesin",
+        "foto": "https://cdn.pixabay.com/photo/2014/06/15/21/34/machine-369520_1280.jpg",
+        "kategori": "Teknologi",
+        "deskripsi": "Di era modern saat ini, machine (mesin) menjadi bagian penting dalam kehidupan manusia. Hampir semua aktivitas, mulai dari pekerjaan industri hingga kebutuhan sehari-hari, tidak lepas dari peran mesin. Mesin membantu manusia bekerja lebih cepat, efisien, dan akurat."
+    },
+    {
+        "id": 1776356797,
+        "judul": "Jadi sukses diumur 17 tahun",
+        "foto": "https://cdn.pixabay.com/photo/2024/09/05/03/55/ai-generated-9023553_1280.jpg",
+        "kategori": "Lifestyle",
+        "deskripsi": "Sukses di usia 17 bukan tentang kaya atau terkenal, tetapi tentang berani memulai, belajar hal baru, dan mengembangkan diri; kegagalan adalah bagian dari proses, dan dengan konsistensi serta kemauan untuk terus belajar, masa depan cerah bisa mulai dibangun sejak sekarang."
+    }
+]
